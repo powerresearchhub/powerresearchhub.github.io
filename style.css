@@ -50,3 +50,8 @@ a.english-title:hover{color:var(--a);text-decoration:underline}
 .paper h1.bilingual{margin-bottom:7px}
 .paper .english-title{font-size:clamp(17px,2.1vw,21px);margin:0 0 21px}
 @media(max-width:600px){.english-title{font-size:15px}#query::placeholder{font-size:13px}}
+
+.more-search{font-size:14px;color:#415b67;margin:0 0 1.5rem;line-height:1.6}
+.more-search summary{cursor:pointer;color:#116c65;font-weight:500}
+.paper .more-search .links{border:0;padding:0;margin:10px 0 0;gap:8px 18px}
+.links a{white-space:nowrap}
